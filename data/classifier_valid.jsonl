@@ -1,0 +1,5 @@
+{"input":"质量有问题，我要退款","expected":"退款"}
+{"input":"没人处理，我真的很生气","expected":"投诉"}
+{"input":"这个怎么使用？","expected":"咨询"}
+{"input":"嗯嗯，知道了","expected":"其他"}
+
